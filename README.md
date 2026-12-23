@@ -18,3 +18,17 @@ the time period between today and the last commit is crazy still
 its great i managed to do something when im under pressure all the time especially from my exams nextt month but oh well it is what it is
 
 again click on src then java to see the changes ive made anyways im outta here fellas goodbye
+
+
+
+23/12/2026
+
+well its been some time since ive last updated the repo huh?
+
+ill try to be more active but its kinda hard because of exams and what not 
+
+anyways today i learned both nested if statements AND printf statements
+
+i also finally got android studio on my machine however i need to finish oop first
+
+go check out the code at src and then java anyways peace out fellas
